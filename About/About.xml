@@ -5,7 +5,7 @@
   <author>Tamias</author>
   <url>https://github.com/emipa606/CowboySongsandTrailTunes</url>
   <supportedVersions>
-    <li>1.6</li>
+    <li>1.7</li>
   </supportedVersions>
   <modDependencies>
   </modDependencies>
@@ -32,8 +32,8 @@
 Update of Tamiass mod
 https://steamcommunity.com/sharedfiles/filedetails/?id=1413217295
 
-[b]The release of RimWorld 1.6 added improved support for [url=https://github.com/emipa606/AssetBuilder/blob/main/README.md]Asset Bundles[/url][/b].
-To avoid doubling the size of the mod, it was re-released using only Asset Bundles, you can find the previous version of this mod [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2397968000]here[/url].
+[b]The release of RimWorld 1.7 added a system where assets like textures and sounds can be cached to improve performance[/b].
+To avoid doubling the size of the mod, it was re-released with only this cache included, you can find the previous version of this mod [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3539755784]here[/url].
 
 - Removed the need for having the Westernization mod active
 - This mod simply enables the cowboy tunes from [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2237100861]Rimworld Westernization Project[/url] to be played on the radio and gramophone in [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2249289906]Industrial Age - Objects and Furniture[/url]
@@ -99,9 +99,6 @@ Links
 [*] Do not report errors by making a discussion-thread, I get no notification of that.
 [*] If you have the solution for a problem, please post it to the GitHub repository.
 [*] Use [url=https://github.com/RimSort/RimSort/releases/latest]RimSort[/url] to sort your mods
-[/list] 
-
-[url=https://steamcommunity.com/sharedfiles/filedetails/changelog/3539755784][img]https://img.shields.io/github/v/release/emipa606/CowboySongsandTrailTunes?label=latest%20version&amp;style=plastic&amp;color=9f1111&amp;labelColor=black[/img][/url] | tags:  music,  gramophone
-</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.6.1</modVersion>
+[/list]  | gramophone, music</description>
+  <modVersion IgnoreIfNoMatchingField="True">1.7.0</modVersion>
 </ModMetaData>
